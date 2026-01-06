@@ -1,0 +1,113 @@
+@media (max-width: 72rem) {
+    html {
+        font-size: 56.25%;
+    }
+}
+
+@media (max-width: 48.5rem) {
+    html{
+        font-size: 50%;
+    }
+
+    td div {
+        width:100%;
+    }
+    
+    form {
+        width: 100%;
+    }
+}
+
+@media (max-width: 36.25rem) {
+
+    html {
+        font-size: 46.875%;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    td div {
+        width:100%;
+    }
+    
+    form {
+        width: 100%;
+    }
+
+    .card-container {
+        width: 70%;
+        margin: 0 auto;
+    }
+
+    .feature-flexbox {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  
+}
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1rem;
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+   .hamburger, .close {
+    display: block;
+   }
+
+   .nav-links ul {
+  flex-direction: column;
+  justify-content: flex-start;
+  text-align: left;
+  top: 0;
+  font-size: 3rem;
+  background-color: black;
+  padding: 20px;
+  position: absolute;
+  right: -100%;
+  bottom: 0;
+  width: 300px; 
+  transition: 0.7s ease-out
+}
+
+#menu-toggle:checked ~ .header-link {
+    right: 0;
+}
+
+   .wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 1.5rem;
+}
+
+
+   .footer-divs, .rule-container {
+    display: none;
+   }
+
+   footer {
+    padding-top: 0;
+   }
+}
+
+@media (max-width: 24.625rem) {
+    .first--section h1 {
+        text-align: center;
+    }
+
+    .first--section p {
+        text-align: center;
+    }
+
+   form {
+    overflow-x: auto;
+   }
+}

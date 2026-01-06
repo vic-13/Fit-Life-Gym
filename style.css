@@ -1,0 +1,475 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-color: #17f14dd5;
+  --light-bg-color: #f4f6f8;
+  --border-color: #E5E7EB;
+}
+
+html {
+  font-size: 62.5%;
+  /* 1rem = 10px */
+}
+
+body {
+  font-family: montserrat;
+  min-height: 100vh;
+}
+ /* Header Section */
+header {
+  background-color: black;
+}
+
+header p {
+  font-size: 2.5rem;
+  font-weight: 500;
+  color: var(--bg-color);
+  padding: 1rem 0;
+}
+
+.container {
+  max-width: 120rem;
+  padding: 0 10px;
+  margin: 0 auto;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  color: white;
+}
+
+.nav-links ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  font-size: 1.6rem;
+}
+
+
+
+.hamburger, .close {
+  display: none;
+  font-size: 2.6rem;
+  cursor: pointer;
+}
+
+nav .hamburger{
+  color: white;
+}
+
+#menu-toggle{
+  display: none;
+}
+
+.nav-links ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+/* main section */
+
+.first-sec {
+  background-color: rgb(19, 17, 17);
+  color: white;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.first--section {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+  height: 300px;
+}
+
+.first--section h1 {
+  font-size: 4rem;
+}
+
+.first--section p,
+.first--section a {
+  font-size: 1.2rem;
+}
+
+.first--section a {
+  background-color: var(--bg-color);
+  color: black;
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 25px;
+}
+
+#plan {
+  width: 100%;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  padding-bottom: 0.8rem;
+  padding-top: 3rem;
+  font-weight: 700;
+}
+
+.horizontal-rule {
+  width: 5%;
+  margin: 0 auto;
+  border: 1px solid var(--bg-color);
+}
+
+.card-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1rem;
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  box-shadow: 0px 3px 10px rgb(0, 0, 0, 0.15);
+  border-radius: 1rem;
+  padding-top: 3rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  padding-bottom: 4rem;
+}
+
+.card-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.topic-bold {
+  text-align: center;
+}
+
+.card h3 {
+  font-size: 2rem;
+}
+
+.price {
+  font-size: 4rem;
+  font-weight: bold;
+}
+.card ul li {
+  list-style: none;
+  padding-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.card-info {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.card-info i {
+  color: var(--bg-color);
+}
+
+button {
+  width: 90%;
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 0.7rem 3rem;
+  border-radius: 25px;
+}
+
+.pro-card:hover,
+.elite-card:hover,
+.basic-card:hover {
+  border-top: none;
+  border-left: 2px solid var(--bg-color);
+  border-bottom: 2px solid var(--bg-color);
+  border-right: 2px solid var(--bg-color);
+}
+
+.pro-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.pro-top p {
+  background-color: var(--bg-color);
+  padding: 0.5rem;
+  border-radius: 10px;
+}
+
+.schedule-sec {
+  background-color: var(--light-bg-color);
+  padding-bottom: 3rem;
+  width: 100%;
+  overflow-x: auto;
+  margin: 0 auto;
+  
+}
+
+table {
+  margin: 0 auto;
+  border-spacing: 20px 20px;
+ width: 70%;
+  font-size: 1.2rem;
+  border-collapse: collapse;
+  margin-top: 30px;
+  background-color: white;
+  box-shadow: 0px 3px 10px rgb(0, 0, 0, 0.15);
+}
+
+
+table th {
+  text-align: left;
+  background-color: black;
+  padding: 10px;
+  font-weight: bold;
+  color: white;
+  border-right: 1px soild #fff;
+}
+
+.bold-col {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+td div {
+  background-color: var(--bg-color);
+  text-align: center;
+  width: 70%;
+  padding: 0.3rem;
+  border-radius: 5px;
+}
+
+tbody td {
+  padding: 1rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.card-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  padding: 5px;
+}
+
+.feature-flexbox {
+  display: flex;
+  gap: 35px;
+  justify-content: center;
+  margin-top: 50px;
+   margin-bottom: 65px;
+  
+}
+
+.card-2 .topic-bold {
+  font-size: 1.6rem;
+  font-weight: 650;
+}
+
+.card-2 .text {
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.image {
+  width: 50px;
+}
+
+/* FORM SECTION */
+
+form {
+    width: 70%;
+    margin: 0 auto;
+    padding: 2rem;
+    margin-top: 2rem;
+    margin-bottom: 5rem;
+    border-radius: 1rem;
+    box-shadow: 0px 3px 10px rgb(0, 0, 0, 0.15);
+}
+
+.label-container {
+  display: flex;
+  gap: 1px;
+}
+.asterik {
+  color: red;
+  font-weight: bold;
+}
+
+.wrapper {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 1.5rem;
+}
+
+.item {
+    flex: 1;
+}
+
+.item select {
+  padding: 11px;
+  width: 100%;
+  border-radius: 4px;
+  margin-top: 7px;
+  outline: none;
+  border: 1px solid var(--border-color);
+}
+
+.item label {
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+
+.wrapper input {
+      width: 100%;
+      padding: 12px;
+      border-radius: 4px;
+      outline: none;
+      border: 1px solid var(--border-color);
+      margin-top: 7px;
+      
+}
+
+form p .goals {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+form .exp-lev {
+  display: flex;
+  gap: 0.2rem;
+  margin-top: 1.5rem;
+}
+form .exp {
+   font-size: 1.4rem;
+  font-weight: 600;
+  /* padding-top: 15px; */
+}
+
+form p .sect {
+  color: grey;
+  font-weight: 500;
+}
+
+.radio-buttons{
+  margin-bottom: 1.5rem;
+}
+
+.radio-buttons, .checkboxes{
+  margin-top: 2rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.checkboxes .check, .radio-buttons .button-container {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.radio-buttons label, .checkboxes label {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+form p .text {
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+textarea {
+  width: 100%;
+  padding: 1rem;
+  outline: none;
+  margin-top: 0.8rem;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  font-size: 1.5rem;
+}
+
+.registration {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  margin-top: 0.7rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+form button {
+  background-color: var(--bg-color);
+  color: black;
+  padding: 10px 0;
+  font-weight: 600;
+  width: 100%;
+}
+
+/* FOOTER SECTION */
+
+footer {
+  background-color: black;
+  padding-top: 30px;
+}
+
+.footer-divs {
+  display: flex;
+  font-size: 1.1rem;
+  color: white;
+  gap: 1rem;
+  justify-content: space-between;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 0;
+  padding-bottom: 1.5rem;
+}
+
+.bottom-links {
+  display: flex;
+  padding: 1rem;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.bottom-links p.hour-last {
+  color: grey;
+}
+
+.bottom-links h4 {
+  font-size: 1.4rem;
+  color: var(--bg-color);
+}
+
+.bottom-links div a {
+  color: white;
+  text-decoration: none;
+}
+
+.rule {
+  border-color: grey;
+}
+
+footer p.copyright {
+  color: white;
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 1.2rem;
+}
